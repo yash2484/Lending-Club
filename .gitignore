@@ -1,0 +1,27 @@
+@"
+# Specific large data file — keep out of repo
+lc_2016_2017.csv
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File .gitignore -Encoding ascii
